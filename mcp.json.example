@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "minimax-web-search": {
+      "command": "/ABSOLUTE/PATH/TO/THIS/FOLDER/.venv/bin/python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/THIS/FOLDER/minimax_web_search.py"
+      ],
+      "cwd": "/ABSOLUTE/PATH/TO/THIS/FOLDER",
+      "env": {
+        "MINIMAX_MODEL": "MiniMax-M3"
+      }
+    }
+  }
+}
